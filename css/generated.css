@@ -1,0 +1,7 @@
+/*
+ * Hoja de estilos de distribución.
+ *
+ * El diseño se mantiene en styles.css para que sea fácil de editar. Este
+ * archivo funciona como punto de entrada publicado para la versión final.
+ */
+@import url("./styles.css");
