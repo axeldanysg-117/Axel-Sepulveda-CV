@@ -1,7 +1,29 @@
 /*
- * Hoja de estilos de distribución.
- *
- * El diseño se mantiene en styles.css para que sea fácil de editar. Este
- * archivo funciona como punto de entrada publicado para la versión final.
+ * Hoja de estilos generada.
+ * Debe cargarse después de styles.css para complementar la hoja fuente.
  */
-@import url("./styles.css");
+
+:where(a, button):focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-inner,
+  .section,
+  .contact-section {
+    animation: reveal-content 450ms ease both;
+  }
+}
+
+@keyframes reveal-content {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
