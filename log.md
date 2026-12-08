@@ -38,6 +38,7 @@ contacto.
 - 694933e — Practica 11
 - 9ad707b — Actividad 11
 - 2c981a8 — Sesión 11
+- b98d866 — Agrega bitácora e interacción del sitio
 
 ## Próximo paso
 
